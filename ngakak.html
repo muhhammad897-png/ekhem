@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Get Well Soon — Surprise</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(180deg, #071027, #08182b);
+      color: #e6eef8;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+    }
+    .card {
+      background: rgba(255,255,255,0.05);
+      padding: 32px;
+      border-radius: 16px;
+      box-shadow: 0 8px 30px rgba(0,0,0,0.6);
+      max-width: 600px;
+      width: 100%;
+      text-align: center;
+    }
+    button {
+      background: #f59e0b;
+      border: none;
+      padding: 12px 20px;
+      margin-top: 20px;
+      border-radius: 8px;
+      font-weight: bold;
+      cursor: pointer;
+      font-size: 16px;
+    }
+    .hidden { display: none; }
+    .success {
+      background: linear-gradient(90deg,#10b981,#06b6d4);
+      padding: 20px;
+      border-radius: 12px;
+      color: #012;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <!-- Step 1 -->
+    <div id="step1">
+      <h1>👀</h1>
+      <button onclick="nextStep(2)">Kepo ya 😏</button>
+    </div>
+
+    <!-- Step 2 -->
+    <div id="step2" class="hidden">
+      <h1>😏</h1>
+      <button onclick="nextStep(3)">Kepo bngt dah🤪 </button>
+    </div>
+
+    <!-- Step 3 -->
+    <div id="step3" class="hidden">
+      <h1>😏</h1>
+      <button onclick="nextStep(4)">Ciye kena lagi, wkwk🤪 </button>
+    </div>
+
+    <!-- Step 4 (Ucapan) -->
+    <div id="step4" class="hidden">
+      <div class="success">
+        <h2> Get well soon yungg</h2>
+        <p>gayane petentang petenteng kenek demam syedih lemas letih lesu L.....🤭</p>
+        <p>— 🖕ndang mari ben iso nantang i gelot, ben iso ngece🖕</p>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    function nextStep(step) {
+      document.querySelectorAll('.card > div').forEach(div => div.classList.add('hidden'));
+      document.getElementById('step' + step).classList.remove('hidden');
+    }
+  </script>
+</body>
+</html>
